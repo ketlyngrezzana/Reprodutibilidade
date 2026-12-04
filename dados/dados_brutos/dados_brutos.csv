@@ -1,0 +1,1010 @@
+Animais coletados em Campo;;;;;;;;;;;;;;;;;;;;;Paramêtros da água;;;;;;;
+Identificação;Data;Hora;Município;Parcela;Coordenadas;Espécie;Imagem;Microhabitat;Licença;Tamanho (cm);Sexo (F ou M);Peso;N° de tombo;Data de triagem das amostras;Passou Swab?;Fígado retirado para Rv?;Sinais clinícos de Rv ou Bd?;Observações;Responsáveis pela coleta;Campanha;COD mg/L;TOC mg/L;TDS (sólidos totais dissolvidos em ppm);UV275 au/cm;EC us/cm;T (ºC);pH;Condutividade µS/cm
+1BF;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Boana faber;1BF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+2BF;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Boana faber;2BF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+3LP;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Leptodactylus podicipinus;3LP.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+4SF;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Scinax fuscovarius;4SF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+5SF;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Scinax fuscovarius;5SF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+6SF;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Scinax fuscovarius;6SF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+7SF;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Scinax fuscovarius;7SF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+8SF;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Scinax fuscovarius;8SF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+9DM;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Dendropsophus minutus;9DM.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+10DM;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Dendropsophus minutus;10DM.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+11DM;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Dendropsophus minutus;11DM.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+12DM ;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Dendropsophus minutus;12DM.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+13DM;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Dendropsophus minutus;13DM.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+14DM;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Dendropsophus minutus;14DM.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+15DM;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Dendropsophus minutus;15DM.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+16SF;23/11/2025;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Scinax fuscovarius;16SF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 24/11/25;Sim;Sim;Não;;Ketlyn, Karla, Juan, Fernando e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+17BA;24/11/2025;20:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Boana albopunctata;17BA.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 25/11/25;Sim;Sim;Não;;Ketlyn e Fernando;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+18SF;24/11/2025;20:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Scinax fuscovarius;18SF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 25/11/25;Sim;Sim;Não;;Ketlyn e Fernando;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+19BA;24/11/2025;20:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Boana albopunctata;19BA.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 25/11/25;Sim;Sim;Não;;Ketlyn e Fernando;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+20BA;24/11/2025;20:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Boana albopunctata;20BA.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 25/11/25;Sim;Sim;Não;;Ketlyn e Fernando;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+21PA;24/11/2025;20:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Proceratophrys avelinoi;21PA.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 25/11/25;Sim;Sim;Não;;Ketlyn e Fernando;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+22;24/11/2025;20:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 17'', W 54° 3' 33'';Girino - identificar espécie;22.JPG;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 25/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn e Fernando;1ª campanha - 22/11/2025 a 30/11/2025;3.12;4.32;7;0,043;14;24.0;5.96;13
+23LP;26/11/2025;20:30;Foz do Iguaçu;Brejo - Poço Preto;S 25° 35' 44'', W 54° 23' 36'';Leptodactylus podicipinus;23LP.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 27/11/25;Sim;Sim;Não;;Ketlyn, Karla, Nikolle e Gabriella;1ª campanha - 22/11/2025 a 30/11/2025;Colocar os parâmetros;;;;;;;
+24;-;-;-;-;-;N° não existe;-;-;;;;;;-;-;-;-;;-;1ª campanha - 22/11/2025 a 30/11/2025;-;-;-;-;-;-;-;-
+25BA;26/11/2025;21:43;Foz do Iguaçu;Parcela 5 - Busca ativa noturna;S 25° 37' 40'', W 54° 27' 46'';Boana albopunctata;25BA.JPG;Vegetação Semi-Aquática - Córrego entre as parcelas 4 e 5;Ketlyn;;;;;Amostras triadas em 27/11/25;Sim;Sim;Não;Encontrado durante a busca noturna entre as parcelas 4 e 5 - Encontro ocasional;Juan e Pedro;1ª campanha - 22/11/2025 a 30/11/2025;Colocar os parâmetros;;;;;;;
+26RO;26/11/2025;16:00;Foz do Iguaçu;Parcela 5 - Busca ativa diurna;S 25° 36' 47'', W 54° 25' 22'';Rhinella ornata;26RO.JPG;Terrestre - Serrapilheira;Ketlyn;;;;;Amostras triadas em 27/11/25;Sim;Sim;Não;Encontrado durante a busca ativa diurna dentro da parcela 5;Nikolle e Gabriella ;1ª campanha - 22/11/2025 a 30/11/2025;-;-;-;-;-;-;-;-
+Amostras - Caixa 2 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+27 AP;29/11/2025;21:40;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Aplastodiscus perviridis;27AP.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 29/11/25;Sim;Sim;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;6.11;8.73;7;0,087;13;20.4;6.53;16
+28 AP;29/11/2025;21:40;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Aplastodiscus perviridis;28AP.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 29/11/25;Sim;Sim;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;6.11;8.73;7;0,087;13;20.4;6.53;16
+29 AP;29/11/2025;21:40;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Aplastodiscus perviridis;29AP.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 29/11/25;Sim;Sim;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;6.11;8.73;7;0,087;13;20.4;6.53;16
+30 HB;29/11/2025;21:40;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Haddadus binotatus;30HB.JPG;Vegetação Semi-Aquática;Michel;4 cm;Macho;3,75g;CA - 2598;Amostras triadas em 29/11/25;Sim;Sim;Não;Nova espécie descrita para o parque. Eutanasiado;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;6.11;8.73;7;0,087;13;20.4;6.53;16
+31 BF;29/11/2025;21:40;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Boana faber;31BF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 29/11/25;Sim;Sim;Não;Estava com 3 parasitos. Sanguessuga na axila e dedos das mãos;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;6.11;8.73;7;0,087;13;20.4;6.53;16
+32RO;29/11/2025;21:40;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Rhinella ornata;32RO.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 29/11/25;Sim;Sim;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;6.11;8.73;7;0,087;13;20.4;6.53;16
+33LP;29/11/2025;21:40;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Leptodactylus podicipinus;33LP.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 29/11/25;Sim;Sim;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;6.11;8.73;7;0,087;13;20.4;6.53;16
+34SF;29/11/2025;21:40;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Scinax fuscovarius;34SF.JPG;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 29/11/25;Sim;Sim;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;6.11;8.73;7;0,087;13;20.4;6.53;16
+35;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - identificar espécie;35.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+36;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;36.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+37;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;37.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+38;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;38.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+39;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;39.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+40;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;40.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+41;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;41.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+42;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;42.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+43;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;43.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+44;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;44.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+45;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Rhinella - identificar;45.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+46;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - identificar espécie;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;Provavelmente Leptodactylus;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+47;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - identificar espécie;47.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;Provavelmente Leptodactylus;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+48;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - identificar espécie;48.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;Provavelmente Leptodactylus;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+49;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - identificar espécie;49.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;Provavelmente Leptodactylus;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+50;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - identificar espécie;50.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;Provavelmente Leptodactylus;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+51;30/11/2025;16:05;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - identificar espécie;51.JPG;Lagoa;Ketlyn;;;;;Amostras triadas em 30/11/25;Não. Animal armazenado inteiro em alcóol PA;Não. Animal armazenado inteiro em alcóol PA;Não;Provavelmente Leptodactylus;Ketlyn, Fernando, Juan, Nicolas, Udo e Gabriel;1ª campanha - 22/11/2025 a 30/11/2025;4,04;5.72;0;0,057;0;22.4;5.93;5
+52RD;25/01/2026;21:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 42'';Rhinella diptycha;52RD.jpeg;Terrestre - ao lado do corpo d'água;Ketlyn;;;;;Amostras triadas em 25/01/26;Sim;Sim;Não ;Trocar etiqueta do saco. Foi colocado como RO (ornata);Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;-;-;-;-;-;-;-;-
+53SF;25/01/2026;21:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 42'';Scinax fuscovarius;53SF.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 25/01/26;Sim;Sim;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;0.28;0.37;22;0,004;43;23.6;6.14;55
+54SF;25/01/2026;22:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Scinax fuscovarius;54SF.jpeg;Vegetação semi-aquática - próximo a poça temporária;Ketlyn;;;;;Amostras triadas em 25/01/26;Sim;Sim;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;Colocar os parametros da noite;;;;;;;
+55DM;25/01/2026;21:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 42'';Dendropsophus minutus;55DM.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 25/01/26;Sim;Sim;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;0.28;0.37;22;0,004;43;23.6;6.14;55
+56DM;25/01/2026;21:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 42'';Dendropsophus minutus;56DM.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 25/01/26;Sim;Sim;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;0.28;0.37;22;0,004;43;23.6;6.14;55
+57;25/01/2026;21:00;Foz do Iguaçu;Corpo d'água - Entre as parcelas 4 e 5 ;S 25° 37' 2'', W 54° 25' 29'';Girino;Sem foto;Riacho;Ketlyn;;;;;Amostras triadas em 25/01/26;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;0.14;0.19;9;0,002;17;22.3;5.61;20
+58;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;58.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+59;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;59.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+60;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;60.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+61;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;61.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+62;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;62.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+63;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;63.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+64;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;64.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+Amostras - Caixa 3;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+65;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;65.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+66;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;66.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+67;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;67.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+68;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;68.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+69;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;69.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+70;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;70.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+71;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;71.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+72;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;72.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+73;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;73.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+74;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;74.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+75;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;75.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+76;26/01/2026;15:00;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino;76.jpeg;Poça temporária entre as rochas;Ketlyn;;;;;Amostras triadas em 26/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.43;9.19;40;0,092;80;32.3;7.64;92
+77BF;29/01/2026;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 42'', W 54° 1' 24'';Boana faber;77BF.jpeg;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 29/01/2026;Sim;Sim;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;3.12;4.32;7;0,043;14;24.0;5.96;13
+78BF;29/01/2026;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 42'', W 54° 1' 24'';Boana faber;78BF.jpeg;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 29/01/2026;Sim;Sim;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;3.12;4.32;7;0,043;14;24.0;5.96;13
+79;29/01/2026;21:00;Serranópolis do Iguaçu;Corrégo - Parcela 2;S 25° 27' 37'', W 54° 1' 21'';Girino;79.jpeg;Aquático - brejo;Ketlyn;;;;;Amostras triadas em 30/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;8.20;11.7;7;0,117;13;23.7;6.67;13
+80;29/01/2026;21:00;Serranópolis do Iguaçu;Corrégo - Parcela 2;S 25° 27' 37'', W 54° 1' 21'';Girino;80.jpeg;Aquático - brejo;Ketlyn;;;;;Amostras triadas em 30/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;8.20;11.7;7;0,117;13;23.7;6.67;13
+81;29/01/2026;21:00;Serranópolis do Iguaçu;Corrégo - Parcela 2;S 25° 27' 37'', W 54° 1' 21'';Girino;81.jpeg;Aquático - brejo;Ketlyn;;;;;Amostras triadas em 30/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;8.20;11.7;7;0,117;13;23.7;6.67;13
+82;29/01/2026;21:00;Serranópolis do Iguaçu;Corrégo - Parcela 2;S 25° 27' 37'', W 54° 1' 21'';Girino;82.jpeg;Aquático - brejo;Ketlyn;;;;;Amostras triadas em 30/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;8.20;11.7;7;0,117;13;23.7;6.67;13
+83;29/01/2026;21:00;Serranópolis do Iguaçu;Corrégo - Parcela 2;S 25° 27' 37'', W 54° 1' 21'';Girino;83.jpeg;Aquático - brejo;Ketlyn;;;;;Amostras triadas em 30/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;8.20;11.7;7;0,117;13;23.7;6.67;13
+84;29/01/2026;21:00;Serranópolis do Iguaçu;Corrégo - Parcela 2;S 25° 27' 37'', W 54° 1' 21'';Girino;84.jpeg;Aquático - brejo;Ketlyn;;;;;Amostras triadas em 30/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;8.20;11.7;7;0,117;13;23.7;6.67;13
+85;29/01/2026;21:00;Serranópolis do Iguaçu;Corrégo - Parcela 2;S 25° 27' 37'', W 54° 1' 21'';Girino;85.jpeg;Aquático - brejo;Ketlyn;;;;;Amostras triadas em 30/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;8.20;11.7;7;0,117;13;23.7;6.67;13
+86;29/01/2026;21:00;Serranópolis do Iguaçu;Corrégo - Parcela 2;S 25° 27' 37'', W 54° 1' 21'';Girino;86.jpeg;Aquático - brejo;Ketlyn;;;;;Amostras triadas em 30/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;8.20;11.7;7;0,117;13;23.7;6.67;13
+87;29/01/2026;21:00;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 42'', W 54° 1' 24'';Girino;87.jpeg;Aquático - brejo;Ketlyn;;;;;Amostras triadas em 30/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;8.20;11.7;7;0,117;13;23.7;6.67;13
+88BF;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Boana faber;88BF.jpeg;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 31/01/2026;Sim;Sim;Não ;Sem o 2° dedo da mão direita;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+89BF;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Boana faber;89BF.jpeg;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 31/01/2026;Sim;Sim;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+90AP;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Aplastodiscus perviridis;90AP.jpeg;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 31/01/2026;Sim;Sim;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+91;-;-;-;-;-;N° não existe;-;-;;-;-;;;-;-;-;-;-;-;-;-;-;-;-;-;-;-;-
+92;-;-;-;-;-;N° não existe;-;-;;-;-;;;-;-;-;-;-;-;-;-;-;-;-;-;-;-;-
+93;-;-;-;-;-;N° não existe;-;-;;-;-;;;-;-;-;-;-;-;-;-;-;-;-;-;-;-;-
+94PC;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Physalaemus carrizorum;94PC.jpeg;Vegetação Semi-Aquática;Ketlyn;;;;;Amostras triadas em 31/01/2026;Sim;Sim;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+95;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino;95.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+96;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino;96.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+97;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino;97.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+98;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino;98.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+99;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino;99.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+100;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino;100.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+101;30/01/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino;101.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;6.11;8.73;7;0,087;13;20.4;6.53;16
+102 RD;31/01/2026;18:46;Céu Azul;Entre parcela 1 e 2 - Ocasional;S 25° 8' 4'', W 53° 49' 11'';Rhinella diptycha;102RD.jpeg;Terrestre, na serrapilheira, próximo ao córrego;Ketlyn;;;;;Amostras triadas em 31/01/2026;Sim;Sim;Não ;Encontro ocasional durante a busca ativa noturna;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;-;-;-;-;-;-;-;-
+103;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;103.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+104;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;104.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+105;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;105.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+106;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;106.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+107;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;107.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+108;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;108.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+109;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;109.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+110;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;110.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+111;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;111.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+112;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;Sem foto;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+113;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;113.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+114;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;114.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+115;31/01/2026;21:30;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;115.jpeg;Aquático - Lagoa;Ketlyn;;;;;Amostras triadas em 31/01/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Letícia, Nicolas, Gabriel e Gabriella;2ª campanha - 24/01/2026 a 02/02/2026;4,04;5.72;0;0,057;0;22.4;5.93;5
+116RD;07/03/2026;20:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 43'';Rhinella diptycha;116RD.jpeg;Dentro do corpo d'água;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,53;6.48;24;0,065;47;24.8;6.74;56
+117;-;-;-;N° não existe;-;N° não existe;-;-;;-;-;;;-;-;-;-;-;-;-;-;-;-;-;-;-;-;-
+118LP;07/03/2026;20:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 43'';Leptodactylus podicipinus;118LP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,53;6.48;24;0,065;47;24.8;6.74;56
+119DN;07/03/2026;20:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 43'';Dendropsophus nanus;119DN.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,53;6.48;24;0,065;47;24.8;6.74;56
+120DM;07/03/2026;20:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 43'';Dendropsophus minutus;120DM.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,53;6.48;24;0,065;47;24.8;6.74;56
+Amostras - Caixa 4;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+121BP;07/03/2026;20:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 43'';Boana punctata;121BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,53;6.48;24;0,065;47;24.8;6.74;56
+122BP;07/03/2026;20:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 43'';Boana punctata;122BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,53;6.48;24;0,065;47;24.8;6.74;56
+123BP;07/03/2026;20:30;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 43'';Boana punctata;123BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,53;6.48;24;0,065;47;24.8;6.74;56
+124RD;07/03/2026;22:00;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Rhinella diptycha;Sem foto;Serrapilheira;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;-;-;-;-;-;-;-;-
+125LM;07/03/2026;22:00;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Limnomedusa macroglossa;125LM.jpeg;Poça temporária artificial das obras;Michel;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;Estava com vários bolinhas vermelhas nas pernas e ventre. Provavelmente ácaro. Eutanasiado;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+126LM;07/03/2026;22:00;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Limnomedusa macroglossa;126LM.jpeg;Poça temporária artificial das obras;Michel;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;Essa espécie está na licença do Michel. Posso coletar apenas 5 indivíduos. Eutanasiado;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+127SF;07/03/2026;22:00;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Scinax fuscovarius;127SF.jpeg;Poça temporária artificial das obras;Michel;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;Tinha um verme dentro da boca. Semelhante a um nematoda. Eutanasiado;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+128LP;07/03/2026;22:00;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Leptodactylus podicipinus;128LP.jpeg;Poça temporária artificial das obras;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+129LP;07/03/2026;22:00;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Leptodactylus podicipinus;129LP.jpeg;Poça temporária artificial das obras;Ketlyn;;;;;Amostras triadas em 07/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+130EB;08/03/2026;20:08;Foz do Iguaçu;Trilha das bananeiras;S 25° 39' 21'', W 54° 25' 49'';Elachistocleis bicolor;130EB.jpeg;Serrapilheira;Ketlyn;;;;;Amostras triadas em 08/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;-;-;-;-;-;-;-;-
+131LE;08/03/2026;20:42;Foz do Iguaçu;Trilha das bananeiras;S 25° 39' 21'', W 54° 26' 4'';Leptodactylus elenae;131LE.jpeg;Serrapilheira;Ketlyn;;;;;Amostras triadas em 08/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;-;-;-;-;-;-;-;-
+132;08/03/2026;18:47;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Girino;132.jpeg;Poça temporária artificial das obras;Ketlyn;;;;;Amostras triadas em 08/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Scinax fuscovarius;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+133;08/03/2026;18:47;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Girino;133.jpeg;Poça temporária artificial das obras;Ketlyn;;;;;Amostras triadas em 08/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Scinax fuscovarius;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+134;08/03/2026;18:47;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Girino;134.jpeg;Poça temporária artificial das obras;Ketlyn;;;;;Amostras triadas em 08/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Scinax fuscovarius;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+135;08/03/2026;18:47;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Girino;135.jpeg;Poça temporária artificial das obras;Ketlyn;;;;;Amostras triadas em 08/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Scinax fuscovarius;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+136RO;09/03/2026;21:12;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Rhinella ornata;136RO.jpeg;Serrapilheira - ao lado do do brejo;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;-;-;-;-;-;-;-;-
+137RD;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Rhinella diptycha;137RD.jpeg;Serrapilheira - ao lado do do brejo;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;-;-;-;-;-;-;-;-
+138RD;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Rhinella diptycha;138RD.jpeg;Serrapilheira - ao lado do do brejo;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;-;-;-;-;-;-;-;-
+139 BP;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Boana punctata;139BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,42;6.31;24;0,063;48;24.6;6.73;53
+140 BP;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Boana punctata;140BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,42;6.31;24;0,063;48;24.6;6.73;53
+141 BP;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Boana punctata;141BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,42;6.31;24;0,063;48;24.6;6.73;53
+142 BP;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Boana punctata;142BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,42;6.31;24;0,063;48;24.6;6.73;53
+143 BP;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Boana punctata;143BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,42;6.31;24;0,063;48;24.6;6.73;53
+144 BP;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Boana punctata;144BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,42;6.31;24;0,063;48;24.6;6.73;53
+145 BP;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Boana punctata;145BP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,42;6.31;24;0,063;48;24.6;6.73;53
+146LP;09/03/2026;21:12;Foz do Iguaçu;Riacho - Campinho;S 25° 37' 4'', W 54° 28' 44'';Leptodactylus podicipinus;146LP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;4,42;6.31;24;0,063;48;24.6;6.73;53
+147LP;09/03/2026;19:26;Foz do Iguaçu;Heliponto;S 25° 41' 32'', W 54° 26' 2'';Leptodactylus podicipinus;147LP.jpeg;Poça temporária artificial das obras;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Juan, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;28,7;41.0;58;1.000;23;26.6;7.66;142
+Amostras - Caixa 5;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+148AP;10/03/2026;20:28;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Aplastodiscus perviridis;148AP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+149 PA;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Proceratophrys avelinoi;149PA.jpeg;Serrapilheira - ao lado do do brejo;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;-;-;-;-;-;-;-;-
+150 PA;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Proceratophrys avelinoi;150PA.jpeg;Serrapilheira - ao lado do do brejo;Ketlyn;;;;;Amostras triadas em 09/03/2026;Sim;Sim;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;-;-;-;-;-;-;-;-
+151;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;151.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+152;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;152.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+153;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;153.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+154;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;154.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+155;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;155.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+156;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;156.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+157;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;157.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+158;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;158.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+159;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;159.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+160;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;160.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+161;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;161.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+162;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;162.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+163;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;163.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+164;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;164.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+165;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;165.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+166;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;166.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+167;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;167.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+168;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;168.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+169;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;169.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+170;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;170.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+171;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;171.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+172;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;172.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+173;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;173.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+174;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;174.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+175;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;175.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+176;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;176.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+177;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;177.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+178;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;178.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+179;10/03/2026;21:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 55'', W 53° 49' 22'';Girino;179.jpeg;Brejo - Parcela 1;Ketlyn;;;;;Amostras triadas em 09/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Amostras armazenadas no tubo falcon de 15 ml, por conta do tamanho;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.00;7.14;8;0,071;15;21.5;6.78;18
+180;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;180.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+181;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;181.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+182;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;182.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+183;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;183.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+184;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;184.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+185;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;185.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+186;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;186.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+187;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;187.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+188;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;188.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+189;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;189.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+190;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;190.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+191;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;191.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+192;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;192.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+193;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;193.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+194;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;194.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+Amostras - Caixa 6;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+195;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;195.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+196;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;196.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+197;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;197.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+198;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;198.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+199;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;199.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+200;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;200.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+201;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Girino;201.jpeg;Aquático - Brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+202PA;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Proceratophrys avelinoi;202PA.jpeg;Terrestre - Estava na lama dentro do brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Sim;Sim;Não ;Voucher da Raquel;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+203PA;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Proceratophrys avelinoi;203PA.jpeg;Terrestre - Estava na lama dentro do brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Sim;Sim;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+204PA;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Proceratophrys avelinoi;204PA.jpeg;Terrestre - Estava na lama dentro do brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Sim;Sim;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+205PA;12/03/2026;20:52;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 24'';Proceratophrys avelinoi;205PA.jpeg;Terrestre - Estava na lama dentro do brejo;Ketlyn;;;;;Amostras triadas em 13/03/2026;Sim;Sim;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;13.8;19.8;8;0,198;16;23.3;6.13;16
+206AP;13/03/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 53'', W 53° 49' 22'';Aplastodiscus perviridis;206AP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 13/03/2026;Sim;Sim;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;1.87;2.52;8;0,025;16;20.9;6.55;8
+207AP;13/03/2026;21:30;Céu Azul;Brejo - Parcela 1;S 25° 7' 53'', W 53° 49' 22'';Aplastodiscus perviridis;207AP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 13/03/2026;Sim;Sim;Não ;Estava com a perna estranha direita (vista dorsal), parecia deslocada mas com movimentos normais;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;1.87;2.52;8;0,025;16;20.9;6.55;8
+208AP;13/03/2026;22:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 53'', W 53° 49' 22'';Aplastodiscus perviridis;208AP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 13/03/2026;Sim;Sim;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;1.87;2.52;8;0,025;16;20.9;6.55;8
+209AP;13/03/2026;22:00;Céu Azul;Brejo - Parcela 1;S 25° 7' 53'', W 53° 49' 22'';Aplastodiscus perviridis;209AP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 13/03/2026;Sim;Sim;Não ;;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;1.87;2.52;8;0,025;16;20.9;6.55;8
+210;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;210.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+211;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;211.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+212;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;212.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+213;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;213.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+214;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;214.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+215;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;215.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+216;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;216.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+217;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;217.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+218;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;218.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+219;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;219.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+220;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;220.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+221;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;221.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+222;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;222.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+223;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;223.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+224;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;224.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+225;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;225.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+226;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;226.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+227;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;227.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+228;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;228.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+229;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 34'';Girino;229.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;5.61;8,01;7;0,080;13;24.6;6,04;7
+230;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;230.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+231;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;231.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+232;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;232.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+233;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;233.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+234;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;234.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+235;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;235.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+236;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;236.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+Amostras - Caixa 7;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+237;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;237.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+238;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;238.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+239;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;239.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+240;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;240.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+241;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;241.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+242;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;242.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+243;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;243.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+244;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;244.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+245;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;245.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+246;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;246.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+247;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;247.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+248;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;248.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+249;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;249.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+250;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;250.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+251;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;251.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+252;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;252.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+253;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;253.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+254;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;254.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+255;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;255.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+256;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;256.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+257;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;257.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+258;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;258.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+259;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;259.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+260;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;260.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+261;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;261.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+262;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;262.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+263;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;263.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+264;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;264.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+265;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;265.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+266;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;266.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+267;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;267.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+268;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;268.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+269;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;269.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie com a cauda preta;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+270;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;270.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+271;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;271.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+272;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;272.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+273;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;273.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+274;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;274.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+275;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;275.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+276;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;276.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie diferente das outras duas;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+277;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;277.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie diferente das outras duas;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+278;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;278.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie diferente das outras duas;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+279;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;279.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie diferente das outras duas;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+280;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;280.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie diferente das outras duas;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+281;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;281.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Espécie diferente das outras duas;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+282;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;282.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+283;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;283.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+284;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;284.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+285;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;285.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+286;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;286.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+287;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;287.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+288;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;288.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+289;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;289.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+290;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;290.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+291;14/03/2026;15:07;Céu Azul;Lagoa - Trilha Manoel Gomes;S 25° 9' 14'', W 53° 50' 44'';Girino;291.jpeg;Lagoa;Ketlyn;;;;;Amostras triadas em 14/03/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Provavelmente Boana faber;Ketlyn, Harold, Pedro e Raquél ;3ª campanha - 07/03/2026 a 16/03/2026;19.5;27.8;4;0,278;8;24.3;5.92;5
+Amostras - Caixa 8;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+292;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Scinax fuscovarius;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+293;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Scinax fuscovarius;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+294;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Scinax fuscovarius;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+295;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Scinax fuscovarius;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+296;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+297;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+298;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Scinax fuscovarius;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+299;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+300;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+301;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+302;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+303;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+304;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+305;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+306;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+307;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+308;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+309;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+310;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+311;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+312;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+313;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+314;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+315;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+316;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+317;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+318;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+319;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+320;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+321;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+322;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+324RO;20/07/2026;12:16;Foz do Iguaçu;Trilha do poço preto;S 25° 37' 40', W 54° 27' 47'';Rhinella ornata;324RO.jpeg;Serrapilheira;Ketlyn;;;;;Amostras triadas em 20/07/2026;Sim;Sim;Não ;Confirmar se passei swab na boca também;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;-;-;-;-;-;-;-;-
+325SF;20/07/2026;16:40;Foz do Iguaçu;Heliponto;S 25° 41' 34', W 54° 26' 1'';Scinax fuscovarius;325SF.jpg;Estava no meio das obras;Michel;;;;;Amostras triadas em 20/07/2026;Sim;Não;Não ;Passei swab na pele e boca - para comparar Ranavirus - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;-;-;-;-;-;-;-;-
+326SF;20/07/2026;16:40;Foz do Iguaçu;Heliponto;S 25° 41' 34', W 54° 26' 1'';Scinax fuscovarius;326SF.jpg;Estava no meio das obras;Michel;;;;;Amostras triadas em 20/07/2026;Sim;Não;Não ;Passei swab na pele e boca - para comparar Ranavirus - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;-;-;-;-;-;-;-;-
+327;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+328;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+329;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+330;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+331;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+332;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+333;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+334;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+335;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+336;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+337;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+338;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+339;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+340;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+341;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+342;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+343;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+344;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+345;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+346;20/07/2026;16:13;Foz do Iguaçu;Campinho;S 25° 37' 4', W 54° 28' 44'';Girino - Rhinella diptycha;Sem foto;Lagoa;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;1.43;1.90;23;19;46;21.9;6.55;50
+347;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+348;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+349;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+350;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+351;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+352;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+353;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+354;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+355;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+356;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+357;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+358;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+359;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+360;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+361;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+362;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+363;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+364;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+365;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+366;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+367;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+368;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+369;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+370;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+371;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+372;20/07/2026;17:04;Foz do Iguaçu;Usina São João ;S 25° 37' 38'', W 54° 28' 52'';Girino - Rhinella diptycha;Sem foto;Poça temporária artificial entre rochas;Ketlyn;;;;;Amostras triadas em 20/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificação confirmada;Ketlyn, Juan, Pedro, Gabriel, Udo e Davi ;4ª campanha - 18/07/2026 a 26/07/2026;8.11;11.6;50;0,116;99;22.8;7.22;119
+373BF;21/07/2026;19:53;Serranópolis do Iguaçu;Trilha - entre a parcela 3 e 4;S 25° 28' 1'', W 54° 1' 27'';Boana faber;373BF.jpeg;Estava na árvore;Ketlyn;;;;;Amostras triadas em 21/07/2026;Sim;Sim;Não ;Tirei figado, e passei swab na pele e boca;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;-;-;-;-;-;-;-;-
+374;-;-;-;-;-;Número pulado ;-;-;;-;-;;;-;-;-;-;-;-;-;-;-;-;-;-;-;-;-
+375;-;-;-;-;-;Número pulado ;-;-;;-;-;;;-;-;-;-;-;-;-;-;-;-;-;-;-;-;-
+376OR;22/07/2026;19:21;Serranópolis do Iguaçu;Trilha - entre a parcela 2 e 3;S 25° 27' 47'', W 54° 1' 29'';Odontophrynus reigi;376OR.jpeg;Estava na vegetação da trilha;Ketlyn;;;;;Amostras triadas em 22/07/2026;Sim;Sim;Não ;Espécie nova para o PNI. Tirei figado, passei swab na pele e boca;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;-;-;-;-;-;-;-;-
+377OR;22/07/2026;19:21;Serranópolis do Iguaçu;Trilha - entre a parcela 1 e 2;S 25° 27' 17'', W 54° 1' 36'';Odontophrynus reigi;377OR.jpeg;Estava na vegetação da trilha;Ketlyn;;;;;Amostras triadas em 22/07/2026;Sim;Sim;Não ;Espécie nova para o PNI. Tirei figado, passei swab na pele e boca. Sem o membro anterior esquerdo;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;-;-;-;-;-;-;-;-
+378RO;23/07/2026;18:47;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Rhinella ornata;378RO.jpeg;Serrapilheira;Ketlyn;;;;;Amostras triadas em 23/07/2026;Sim;Sim;Não ;Tirei figado, passei swab na pele e boca;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;-;-;-;-;-;-;-;-
+379PA;23/07/2026;19:18;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 25'';Proceratophrys avelinoi;379PA.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 23/07/2026;Sim;Sim;Não ;Tirei figado, passei swab na pele e boca;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+380PA;23/07/2026;19:18;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 25'';Proceratophrys avelinoi;380PA.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 23/07/2026;Sim;Sim;Não ;Tirei figado, passei swab na pele e boca;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+381RO;23/07/2026;18:47;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Rhinella ornata;381RO.jpeg;Serrapilheira;Ketlyn;;;;;Amostras triadas em 23/07/2026;Sim;Sim;Não ;Tirei figado, passei swab na pele e boca;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;-;-;-;-;-;-;-;-
+382PA;23/07/2026;19:18;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 25'';Proceratophrys avelinoi;382PA.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 23/07/2026;Sim;Sim;Não ;Tirei figado, passei swab na pele e boca;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+383SF;23/07/2026;18:47;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Scinax fuscovarius;383SF.jpeg;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 23/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+384SF;23/07/2026;18:47;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Scinax fuscovarius;384SF.jpeg;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 23/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+385SF;23/07/2026;18:47;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Scinax fuscovarius;385SF.jpeg;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 23/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+386PA;23/07/2026;19:18;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Proceratophrys avelinoi;Sem foto;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 23/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+387PA;23/07/2026;19:18;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Proceratophrys avelinoi;Sem foto;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 23/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+388;23/07/2026;19:30;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Girino;Sem foto;Brejo;Ketlyn;;;;;Amostras triadas em 23/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+389;23/07/2026;19:30;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Girino;Sem foto;Brejo;Ketlyn;;;;;Amostras triadas em 23/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+390;23/07/2026;19:30;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Girino;Sem foto;Brejo;Ketlyn;;;;;Amostras triadas em 23/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+391;23/07/2026;19:30;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Girino;Sem foto;Brejo;Ketlyn;;;;;Amostras triadas em 23/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+392;23/07/2026;19:30;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Girino;Sem foto;Brejo;Ketlyn;;;;;Amostras triadas em 23/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+393;23/07/2026;19:30;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Girino;Sem foto;Brejo;Ketlyn;;;;;Amostras triadas em 23/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+394;23/07/2026;19:30;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Girino;Sem foto;Brejo;Ketlyn;;;;;Amostras triadas em 23/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+395;23/07/2026;19:30;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Girino;Sem foto;Brejo;Ketlyn;;;;;Amostras triadas em 23/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+396;23/07/2026;19:30;Serranópolis do Iguaçu;Brejo - Parcela 2;S 25° 27' 38'', W 54° 1' 23'';Girino;Sem foto;Brejo;Ketlyn;;;;;Amostras triadas em 23/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel e Udo ;4ª campanha - 18/07/2026 a 26/07/2026;0.09;0.13;0;1;0;19.9;5.93;30
+397AP;24/07/2026;19:17;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Aplastodiscus perviridis;397AP.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 24/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+398SF;24/07/2026;19:17;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Scinax fuscovarius;Sem foto;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+399CS;24/07/2026;19:17;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Crossodactylus schmidti;399CS.jpeg;No chão, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;06.05;13
+400CS;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Crossodactylus schmidti;Sem foto;No chão, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;06.05;13
+401CS;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Crossodactylus schmidti;Sem foto;No chão, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Com acáro na pele. Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+402CS;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Crossodactylus schmidti;Sem foto;No chão, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Com acáro na pele. Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+403CS;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Crossodactylus schmidti;Sem foto;No chão, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+404CS;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Crossodactylus schmidti;Sem foto;No chão, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;06.05;13
+405CS;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Crossodactylus schmidti;Sem foto;No chão, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;06.05;13
+406CS;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Crossodactylus schmidti;Sem foto;No chão, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;06.05;13
+407PC;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Physalaemus carrizorum;407PC.jpeg;Vegetação semi-aquática;Ketlyn;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;06.05;13
+408PA;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Proceratophrys avelinoi;Sem foto;Na lama, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 24/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+409;-;-;-;-;-;Número pulado ;-;-;-;-;-;;;-;-;-;-;-;-;-;-;-;-;-;-;;;
+410P;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Physalaemus carrizorum;410P.jpeg;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;06.05;13
+411P;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Physalaemus carrizorum;411P.jpeg;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;06.05;13
+412;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+413;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+414;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+415;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+416;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+417;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+418;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+419;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+420;24/07/2026;20:22;Céu Azul;Riacho entre a parcela 1 e 2;S 25° 8' 4'', W 53° 49' 10'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+421;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.51;3.44;0;0,034;0;18.7;6.93;13
+422;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+423;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+424;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+425;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+426;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+427;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+428;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+429;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+430;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+431;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+432;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+433;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+434;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+435;24/07/2026;20:22;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Girino - Rhinella???;Sem foto;No riacho;Ketlyn;;;;;Amostras triadas em 24/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+436;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+437;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+438;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+439;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+440;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+441;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+442;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+443;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+444;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+445;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+446;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+447;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+448;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+449;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+450;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+451;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+452;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+453;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+454;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+455;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+456;25/07/2026;16:56;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Girino - Rhinella???;Sem foto;Na lagoa;Ketlyn;;;;;Amostras triadas em 25/07/2026;Não. Animal armazenado inteiro em álcool PA;Não. Animal armazenado inteiro em álcool PA;Não ;Identificar espécie;Ketlyn e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+457PA;25/07/2026;20:25;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Proceratophrys avelinoi;457PA e 458PA.jpeg;Na lama, próximo ao corpo d'água;Michel;;Fêmea;;;Amostras triadas em 25/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+458PA;25/07/2026;20:25;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Proceratophrys avelinoi;457PA e 458PA.jpeg;Na lama, próximo ao corpo d'água;Michel;;Macho;;;Amostras triadas em 25/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+459;-;-;-;-;-;Número pulado ;-;-;-;-;-;;;-;-;-;-;-;-;-;-;-;-;-;-;;;
+460SF;25/07/2026;18:52;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Scinax fuscovarius;Sem foto;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 25/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+461SF;25/07/2026;18:52;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Scinax fuscovarius;Sem foto;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 25/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+462SF;25/07/2026;18:52;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Scinax fuscovarius;Sem foto;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 25/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+463SF;25/07/2026;18:52;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Scinax fuscovarius;Sem foto;Vegetação semi-aquática;Michel;;;;;Amostras triadas em 25/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+464PA;25/07/2026;20:25;Céu Azul;Brejo - Parcela 1;S 25° 7' 54'', W 53° 49' 22'';Proceratophrys avelinoi;Sem foto;Na lama, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 25/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;2.43;3.32;1;0,033;1;18.6;6,05;13
+465CS;25/07/2026;18:52;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Crossodactylus schmidti;Sem foto;No chão, próximo ao corpo d'água;Michel;;;;;Amostras triadas em 25/07/2026;Sim;Não;Não ;Apenas passei swab na pele e boca - sem eutanásia;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+466PC;25/07/2026;18:55;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Physalaemus carrizorum;466P.jpeg;No riacho;Ketlyn;;;;;Amostras triadas em 25/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+467PC;25/07/2026;18:55;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Physalaemus carrizorum;467P.jpeg;No riacho;Ketlyn;;;;;Amostras triadas em 25/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+468PC;25/07/2026;18:55;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Physalaemus carrizorum;468P.jpeg;No riacho;Ketlyn;;;;;Amostras triadas em 25/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+469PC;25/07/2026;18:55;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Physalaemus carrizorum;469P.jpeg;No riacho;Ketlyn;;;;;Amostras triadas em 25/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+470PC;25/07/2026;18:55;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Physalaemus carrizorum;470P.jpeg;No riacho;Ketlyn;;;;;Amostras triadas em 25/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+471PC;25/07/2026;18:55;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Physalaemus carrizorum;471P.jpeg;No riacho;Ketlyn;;;;;Amostras triadas em 25/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+472PC;25/07/2026;18:55;Céu Azul;Trilha Manoel Gomes;S 25° 9' 17'', W 53° 50' 35'';Physalaemus carrizorum;472P.jpeg;No riacho;Ketlyn;;;;;Amostras triadas em 25/07/2026;Sim;Sim;Não ;Eutanasiado. Swab pele e retirada do fígado;Ketlyn, Juan, Pedro, Gabriel, Udo e Gabriella;4ª campanha - 18/07/2026 a 26/07/2026;0.57;0.76;0;0,008;0;19.0;5,87;17
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;
