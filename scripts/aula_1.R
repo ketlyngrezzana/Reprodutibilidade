@@ -4,8 +4,8 @@
 
 install.packages('here') #Instala o pacote 'here'
 library(here) #Carregar o pacote 
-dados <- read.csv(here('dados', 'dados_processados.csv'), sep = ';') #Abre o arquivo que está na pasta 'dados'
-dados <- read.csv('dados/dados_processados.csv', sep = ';') #Outra forma de abrir os dados, sem o 'here'
+dados <- read.csv(here('dados', 'dados_processados', 'dados_processados.csv'), sep = ';') #Abre o arquivo que está na pasta 'dados'
+dados <- read.csv('dados/dados_processados/dados_processados.csv', sep = ';') #Outra forma de abrir os dados, sem o 'here'
 
 
 #Configuração do Git e integração com RStudio - 
