@@ -8,7 +8,7 @@ Os dados são de 4 campanhas de campo, feitas entre novembro de 2025 e julho de 
 
 Para cada animal tem a espécie, o local, a data e o horário da coleta, o habitat e os parâmetros da água (pH, temperatura, condutividade etc.).
 
-## Pastas
+## Sobre as pastas
 
 - dados/dados_brutos: planilha original de campo (xlsx e csv)
 - dados/dados_processados: dados já organizados
