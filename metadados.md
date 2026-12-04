@@ -12,7 +12,7 @@ Os dados estão em três arquivos:
 
 - dados_processados.csv (na pasta dados/dados_processados): os dados já organizados, que serão usados nas análises.
   
-## Informações da coleta
+Informações da coleta
 As colunas dizem qual é o animal, quando e onde ele foi coletado. Entre parênteses está o nome que a coluna tinha na planilha original.
 
 - identificacao: o código de cada animal. É um número seguido das iniciais da espécie. Exemplo: 1BF é o animal número 1, da espécie Boana faber. (Identificação)
@@ -57,7 +57,7 @@ As datas de cada campanha foram estas:
 
 - Campanha 4: de 18/07/2026 a 26/07/2026.
   
-## Parâmetros da água
+Parâmetros da água
 Os valores foram medidos na água do lugar da coleta. Por isso, animais coletados no mesmo lugar e no mesmo dia têm os mesmos valores. 
 
 - oxigenio_total_ mg_L: a demanda química de oxigênio (COD). Mostra quanto oxigênio é gasto para quebrar a matéria orgânica e outras substâncias da água. Unidade: mg/L. (COD mg/L)
