@@ -31,10 +31,10 @@ As colunas `latitude_graus` e `longitude_graus` vieram da coluna única "Coorden
 
 | Coluna | O que significa | Formato / exemplo | Nome na planilha bruta |
 
-| `triagem` | Dia em que as amostras do animal foram triadas no laboratório | dd/mm/aaaa, ex.: 24/11/2025 | Data de triagem das amostras |
-| `campanha` | Número da campanha de campo | Número de 1 a 4 | Campanha |
-| `data_inicial` | Primeiro dia da campanha | dd/mm/aaaa | Campanha |
-| `data_final` | Último dia da campanha | dd/mm/aaaa | Campanha |
+| triagem | Dia em que as amostras do animal foram triadas no laboratório | dd/mm/aaaa, ex.: 24/11/2025 | Data de triagem das amostras |
+| campanha | Número da campanha de campo | Número de 1 a 4 | Campanha |
+| data_inicial | Primeiro dia da campanha | dd/mm/aaaa | Campanha |
+| data_final | Último dia da campanha | dd/mm/aaaa | Campanha |
 
 | Campanha | Início | Fim |
 
@@ -49,18 +49,18 @@ Foram medidos na água do ponto de coleta, por isso animais do mesmo ponto e dia
 
 | Coluna | O que significa | Unidade | Valores (mín. – máx.) | Nome na planilha bruta |
 
-| `oxigenio_total_ mg_L` | Demanda química de oxigênio (COD): quanto oxigênio é gasto para oxidar a matéria na água | mg/L | 0,09 – 28,7 | COD mg/L |
-| `carbono_organico_total_ mg_L` | Carbono orgânico total (TOC): quantidade de matéria orgânica dissolvida | mg/L | 0,13 – 41,0 | TOC mg/L |
-| `solidos_totais_dissolvidos_ppm` | Sólidos totais dissolvidos (TDS): sais e minerais dissolvidos | ppm | 0 – 58 | TDS (sólidos totais dissolvidos em ppm) |
-| `UV275_au_cm` | Absorbância de luz UV em 275 nm, indica matéria orgânica na água | au/cm | 0,002 – 19,0 | UV275 au/cm |
-| `condutividade_eletrica_us_cm` | Condutividade elétrica (EC) | µS/cm | 0 – 99 | EC us/cm |
-| `temperatura_graus` | Temperatura da água | °C | 18,6 – 32,3 | T (ºC) |
-| `pH` | Acidez da água (abaixo de 7 = ácida) | sem unidade | 5,61 – 7,66 | pH |
-| `condutividade_µS_cm` | Condutividade (diferença em relação à EC a confirmar) | µS/cm | 5 – 142 | Condutividade µS/cm |
+| oxigenio_total_ mg_L | Demanda química de oxigênio (COD): quanto oxigênio é gasto para oxidar a matéria na água | mg/L | 0,09 – 28,7 | COD mg/L |
+| carbono_organico_total_ mg_L | Carbono orgânico total (TOC): quantidade de matéria orgânica dissolvida | mg/L | 0,13 – 41,0 | TOC mg/L |
+| solidos_totais_dissolvidos_ppm | Sólidos totais dissolvidos (TDS): sais e minerais dissolvidos | ppm | 0 – 58 | TDS (sólidos totais dissolvidos em ppm) |
+| UV275_au_cm` | Absorbância de luz UV em 275 nm, indica matéria orgânica na água | au/cm | 0,002 – 19,0 | UV275 au/cm |
+| condutividade_eletrica_us_cm | Condutividade elétrica (EC) | µS/cm | 0 – 99 | EC us/cm |
+| temperatura_graus | Temperatura da água | °C | 18,6 – 32,3 | T (ºC) |
+| pH | Acidez da água (abaixo de 7 = ácida) | sem unidade | 5,61 – 7,66 | pH |
+| condutividade_µS_cm | Condutividade (diferença em relação à EC a confirmar) | µS/cm | 5 – 142 | Condutividade µS/cm |
 
-No arquivo processado, os decimais usam ponto (ex.: 5.96).
 
 ## Observações:
+
 - Separador: o arquivo CSV usa ponto e vírgula (;).
 
 - Dados faltantes: microhabitat está vazio em 342 dos 462 registros, falta preencher. Os parâmetros da água estão vazios ou com "-" em cerca de 20 registros. Não houve medição, pois, os individuos não estavam próximos da água.
